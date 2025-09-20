@@ -2,6 +2,7 @@
   "expo": {
     "name": "neurofocus",
     "slug": "neurofocus",
+    "owner": "brahmapsen",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +21,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
+      "package": "com.brahmapsen.neurofocus",
       "edgeToEdgeEnabled": true
     },
     "web": {
+      "bundler": "metro",
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "58238aaa-3a6e-4f15-8cab-20c89ce65527"
+      }
     }
   }
 }
